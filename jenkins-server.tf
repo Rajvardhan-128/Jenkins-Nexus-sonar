@@ -55,7 +55,7 @@ data "aws_ami" "latest" {
 }
 */
 ###########################################################################################################
-# Creating EC2 instance out of this latest AMI
+# Creating EC2 instance out of this latest AMI - 
 ###########################################################################################################
 
 resource "aws_instance" "jenkins-server" {   # we are creating a new instance for jenkins-server
